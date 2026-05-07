@@ -1,0 +1,98 @@
+{
+  "vendor_name": "Cotiviti Analytics",
+  "vendor_type": "AI Analytics Platform",
+  "assessment_date": "2026-05-07",
+  "assessed_by": "neha.pannala@bcbs.com",
+  "checklist_items": [
+    {
+      "category": "Legal",
+      "item": "BAA signed and executed",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Legal",
+      "item": "Data Processing Agreement in place",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Legal",
+      "item": "Breach notification terms defined (60 days)",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Security",
+      "item": "SOC 2 Type II certification verified",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Security",
+      "item": "Data encrypted at rest (AES-256)",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Security",
+      "item": "Data encrypted in transit (TLS 1.2+)",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Security",
+      "item": "Multi-factor authentication enforced",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Security",
+      "item": "Penetration testing completed < 12 months",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Privacy",
+      "item": "Minimum necessary data principle confirmed",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Privacy",
+      "item": "Data retention and deletion policy documented",
+      "status": "Complete",
+      "required": true
+    },
+    {
+      "category": "Privacy",
+      "item": "Sub-contractor list reviewed and approved",
+      "status": "Pending",
+      "required": true
+    },
+    {
+      "category": "AI Governance",
+      "item": "Model explainability documentation provided",
+      "status": "Complete",
+      "required": false
+    },
+    {
+      "category": "AI Governance",
+      "item": "Bias testing results reviewed",
+      "status": "Pending",
+      "required": false
+    },
+    {
+      "category": "AI Governance",
+      "item": "Model performance metrics baseline established",
+      "status": "Complete",
+      "required": false
+    },
+    {
+      "category": "AI Governance",
+      "item": "Human oversight process defined",
+      "status": "Complete",
+      "required": false
+    }
+  ]
+}

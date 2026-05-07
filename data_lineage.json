@@ -1,0 +1,57 @@
+[
+  {
+    "step_number": 1,
+    "step_name": "Raw Data Ingestion",
+    "timestamp": "2026-05-07 14:54:33",
+    "input": "EHR system export \u2014 raw patient records",
+    "output": "Raw PHI dataset in memory",
+    "records_in": 0,
+    "records_out": 100,
+    "transformation": "Load CSV from EHR export",
+    "phi_present": true
+  },
+  {
+    "step_number": 2,
+    "step_name": "PHI Validation",
+    "timestamp": "2026-05-07 14:54:33",
+    "input": "Raw PHI dataset \u2014 100 records",
+    "output": "Validated PHI dataset \u2014 100 records",
+    "records_in": 100,
+    "records_out": 100,
+    "transformation": "Schema validation, null checks, duplicate detection",
+    "phi_present": true
+  },
+  {
+    "step_number": 3,
+    "step_name": "HIPAA De-identification",
+    "timestamp": "2026-05-07 14:54:33",
+    "input": "Validated PHI dataset \u2014 100 records",
+    "output": "De-identified dataset \u2014 100 records",
+    "records_in": 100,
+    "records_out": 100,
+    "transformation": "Safe Harbor: removed 18 PHI identifiers, hashed patient IDs, truncated ZIP, year-only dates",
+    "phi_present": false
+  },
+  {
+    "step_number": 4,
+    "step_name": "AI Model Training",
+    "timestamp": "2026-05-07 14:54:33",
+    "input": "De-identified dataset \u2014 100 records",
+    "output": "Trained anomaly detection model",
+    "records_in": 100,
+    "records_out": 100,
+    "transformation": "Z-score anomaly detection, feature engineering on claim amounts",
+    "phi_present": false
+  },
+  {
+    "step_number": 5,
+    "step_name": "Results Export",
+    "timestamp": "2026-05-07 14:54:33",
+    "input": "Model predictions on de-identified data",
+    "output": "Flagged claims CSV \u2014 outputs/deidentified_records.csv",
+    "records_in": 100,
+    "records_out": 100,
+    "transformation": "Export to CSV with anomaly flags and scores",
+    "phi_present": false
+  }
+]
